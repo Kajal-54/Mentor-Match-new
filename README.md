@@ -33,4 +33,4 @@ Fork this repository to your GitHub account.
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/TutorMate
+git clone https://github.com/Kajal-54/TutorMate
